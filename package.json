@@ -1,0 +1,12 @@
+{
+  "name": "web-labs",
+  "private": true,
+  "workspaces": [
+    "lab1-react",
+    "lab2-next",
+    "lab3-next"
+  ],
+  "devDependencies": {
+    "playwright": "^1.58.0"
+  }
+}

@@ -1,0 +1,14 @@
+node_modules/
+.next/
+dist/
+coverage/
+*.tsbuildinfo
+.env*
+!.env.example
+.local/
+*.log
+/reports/
+/evidence/
+/*.bundle
+
+next-env.d.ts
